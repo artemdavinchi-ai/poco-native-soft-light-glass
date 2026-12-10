@@ -55,22 +55,24 @@ su -c 'settings put secure material_style 1'
 
 ## Скриншоты
 
-В каталоге [`screenshots/`](screenshots/) оставлены места для изображений. Добавь туда свои скриншоты и используй эти имена файлов (или поправь ссылки, если выберешь другие):
+Ниже размещены оригинальные изображения, загруженные в репозиторий.
 
-1. `01-before-after.png` — интерфейс до и после активации.
-2. `02-control-center.png` — центр управления.
-3. `03-notifications.png` — панель уведомлений.
-4. `04-system-blur.png` — другие системные окна с эффектом размытия.
+### Главный экран
+![Главный экран 1](screenshots/Screenshot_2026-12-10-10-48-27-302_com.mi.android.globallauncher.jpg)
 
-После загрузки файлов GitHub автоматически покажет изображения по ссылкам ниже:
+![Главный экран 2](screenshots/Screenshot_2026-12-10-10-48-28-713_com.mi.android.globallauncher.jpg)
 
-![Before and after](screenshots/01-before-after.png)
+### Экран блокировки
+![Экран блокировки](screenshots/Screenshot_2026-12-10-10-48-43-944_lockscreen.jpg)
 
-![Control center](screenshots/02-control-center.png)
+### Системные настройки
+![Системные настройки 1](screenshots/Screenshot_2026-12-10-10-49-08-017_com.android.settings.jpg)
 
-![Notifications](screenshots/03-notifications.png)
+![Системные настройки 2](screenshots/Screenshot_2026-12-10-10-49-10-333_com.android.settings.jpg)
 
-![System blur](screenshots/04-system-blur.png)
+![Системные настройки 3](screenshots/Screenshot_2026-12-10-12-57-05-946_com.android.settings.jpg)
+
+![Системные настройки 4](screenshots/Screenshot_2026-12-10-12-57-07-207_com.android.settings.jpg)
 
 ## English version
 
