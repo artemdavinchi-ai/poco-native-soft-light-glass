@@ -55,22 +55,24 @@ No separate installation package is required.
 
 ## Screenshots
 
-The [`screenshots/`](screenshots/) directory has reserved slots for images. Add your screenshots there using these filenames (or update the links if you choose different names):
+The screenshots below are the original files uploaded to this repository.
 
-1. `01-before-after.png` — interface before and after activation.
-2. `02-control-center.png` — Control Center.
-3. `03-notifications.png` — notification shade.
-4. `04-system-blur.png` — other system screens showing the blur effect.
+### Home screen
+![Home screen 1](screenshots/Screenshot_2026-12-10-10-48-27-302_com.mi.android.globallauncher.jpg)
 
-Once uploaded, GitHub will render the images below:
+![Home screen 2](screenshots/Screenshot_2026-12-10-10-48-28-713_com.mi.android.globallauncher.jpg)
 
-![Before and after](screenshots/01-before-after.png)
+### Lock screen
+![Lock screen](screenshots/Screenshot_2026-12-10-10-48-43-944_lockscreen.jpg)
 
-![Control center](screenshots/02-control-center.png)
+### System settings
+![System settings 1](screenshots/Screenshot_2026-12-10-10-49-08-017_com.android.settings.jpg)
 
-![Notifications](screenshots/03-notifications.png)
+![System settings 2](screenshots/Screenshot_2026-12-10-10-49-10-333_com.android.settings.jpg)
 
-![System blur](screenshots/04-system-blur.png)
+![System settings 3](screenshots/Screenshot_2026-12-10-12-57-05-946_com.android.settings.jpg)
+
+![System settings 4](screenshots/Screenshot_2026-12-10-12-57-07-207_com.android.settings.jpg)
 
 ## Russian version
 
