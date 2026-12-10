@@ -55,7 +55,22 @@ No separate installation package is required.
 
 ## Screenshots
 
-Screenshots documenting the result will be added to the `screenshots/` directory when available.
+The [`screenshots/`](screenshots/) directory has reserved slots for images. Add your screenshots there using these filenames (or update the links if you choose different names):
+
+1. `01-before-after.png` — interface before and after activation.
+2. `02-control-center.png` — Control Center.
+3. `03-notifications.png` — notification shade.
+4. `04-system-blur.png` — other system screens showing the blur effect.
+
+Once uploaded, GitHub will render the images below:
+
+![Before and after](screenshots/01-before-after.png)
+
+![Control center](screenshots/02-control-center.png)
+
+![Notifications](screenshots/03-notifications.png)
+
+![System blur](screenshots/04-system-blur.png)
 
 ## Russian version
 
