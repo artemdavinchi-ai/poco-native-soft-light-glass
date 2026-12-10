@@ -1,16 +1,13 @@
 # Screenshots
 
-Upload the guide screenshots to this folder using the filenames below:
+The README files embed the original image files using their exact uploaded filenames:
 
-- `01-before-after.png`
-- `02-control-center.png`
-- `03-notifications.png`
-- `04-system-blur.png`
+- `Screenshot_2026-12-10-10-48-27-302_com.mi.android.globallauncher.jpg`
+- `Screenshot_2026-12-10-10-48-28-713_com.mi.android.globallauncher.jpg`
+- `Screenshot_2026-12-10-10-48-43-944_lockscreen.jpg`
+- `Screenshot_2026-12-10-10-49-08-017_com.android.settings.jpg`
+- `Screenshot_2026-12-10-10-49-10-333_com.android.settings.jpg`
+- `Screenshot_2026-12-10-12-57-05-946_com.android.settings.jpg`
+- `Screenshot_2026-12-10-12-57-07-207_com.android.settings.jpg`
 
-The main README files already contain image links to these paths. You can use different filenames, but then update the corresponding links in both README files.
-
-Suggested content:
-1. Before/after comparison.
-2. Control Center showing the visual style.
-3. Notification shade.
-4. Any other system screen where the native blur/glass effect is visible.
+The image names are intentionally kept unchanged from the upload.
