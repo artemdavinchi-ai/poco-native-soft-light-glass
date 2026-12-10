@@ -55,7 +55,22 @@ su -c 'settings put secure material_style 1'
 
 ## Скриншоты
 
-Скриншоты результата будут добавлены в каталог `screenshots/`, когда будут доступны.
+В каталоге [`screenshots/`](screenshots/) оставлены места для изображений. Добавь туда свои скриншоты и используй эти имена файлов (или поправь ссылки, если выберешь другие):
+
+1. `01-before-after.png` — интерфейс до и после активации.
+2. `02-control-center.png` — центр управления.
+3. `03-notifications.png` — панель уведомлений.
+4. `04-system-blur.png` — другие системные окна с эффектом размытия.
+
+После загрузки файлов GitHub автоматически покажет изображения по ссылкам ниже:
+
+![Before and after](screenshots/01-before-after.png)
+
+![Control center](screenshots/02-control-center.png)
+
+![Notifications](screenshots/03-notifications.png)
+
+![System blur](screenshots/04-system-blur.png)
 
 ## English version
 
